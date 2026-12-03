@@ -138,6 +138,93 @@ Using an isolated Python virtual environment helped manage dependencies and main
 ## Skills Demonstrated
 
 Python | FastAPI | REST APIs | ChromaDB | Ollama | RAG | Vector Databases | Semantic Search | LLM Integration | API Testing | Pydantic | AI Application Development
+## Repository Structure
+
+```text
+rag-api-fastapi/
+├── .gitignore
+├── README.md
+├── build_knowledge_base.py
+├── main.py
+├── requirements.txt
+├── profile.example.txt
+└── Build a RAG API with FastAPI.pdf
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.13
+- Ollama installed and running
+
+### 1. Create a Python virtual environment
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 2. Install Python dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Download the required AI models
+
+```bash
+ollama pull nomic-embed-text
+ollama pull qwen2.5:0.5b
+```
+
+### 4. Prepare the sample profile
+
+Copy the fictional sample profile to the filename expected by the knowledge base script.
+
+```bash
+cp profile.example.txt profile.txt
+```
+
+### 5. Build the knowledge base
+
+```bash
+python build_knowledge_base.py
+```
+
+### 6. Start the FastAPI application
+
+```bash
+uvicorn main:app --reload
+```
+
+### 7. Access the interactive API documentation
+
+Open the following URL in your browser:
+
+http://127.0.0.1:8000/docs
+
+Use Swagger UI to test the available API endpoints.
+
+## Sample Test Questions
+
+The repository includes a fictional profile for testing semantic retrieval and AI-generated responses.
+
+- Where is Oliver Bennett based?
+- What did Oliver study?
+- Which camera does Oliver use?
+- What animals did Oliver photograph in Iceland?
+- What are Oliver's future goals?
+
+## Project Documentation
+
+The complete project walkthrough, implementation details and testing screenshots are available here:
+
+[View Project Documentation (PDF)](Build%20a%20RAG%20API%20with%20FastAPI.pdf)
+
+## Data Privacy
+
+The sample profile contains fictional information. Local databases, personal profile data, virtual environments and Python cache files are excluded from version control through the .gitignore configuration.
 
 ## Future Improvements
 
