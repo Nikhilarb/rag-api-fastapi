@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Local ChromaDB database
+chroma_db/
+
+# Personal profile data
+profile.txt
+
+# macOS system files
+.DS_Store
